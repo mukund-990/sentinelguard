@@ -1,0 +1,27 @@
+{
+    "version":  "1.0.0",
+    "name":  "sentinelguard",
+    "scripts":  {
+                    "preview":  "vite preview",
+                    "build":  "tsc \u0026\u0026 vite build",
+                    "dev":  "vite"
+                },
+    "devDependencies":  {
+                            "@types/react":  "^18.3.12",
+                            "typescript":  "^5.6.3",
+                            "vite":  "^6.0.5",
+                            "postcss":  "^8.4.49",
+                            "tailwindcss":  "^3.4.17",
+                            "autoprefixer":  "^10.4.20",
+                            "@vitejs/plugin-react":  "^4.3.4",
+                            "@types/react-dom":  "^18.3.1"
+                        },
+    "type":  "module",
+    "dependencies":  {
+                         "framer-motion":  "^11.15.0",
+                         "react":  "^18.3.1",
+                         "lucide-react":  "^0.469.0",
+                         "react-dom":  "^18.3.1"
+                     },
+    "private":  true
+}
